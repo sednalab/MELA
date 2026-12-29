@@ -3,7 +3,7 @@
 >
 > **Paper:** Negin Ayoughi, Baharin A. Jodat, Armina Faghihi, Patricio Saavedra, Shiva Nejati, Mehrdad Sabetzadeh. "Synthesizing Behavioural Models of Cyber-Physical Systems Using Automata Learning and Statistical Machine Learning". Automated Software Engineering (AUSE) 33(4): 106, 2026.
 >
-> **Earlier version:** Negin Ayoughi, Shiva Nejati, Mehrdad Sabetzadeh, Patricio Saavedra. "Enhancing Automata Learning with Statistical Machine Learning: A Network Security Case Study". ACM/IEEE International Conference on Model Driven Engineering Languages and Systems (MODELS 2024): 172–182. Its code is at [neayoughi/MELA](https://github.com/neayoughi/MELA).
+> **Paper (earlier version):** Negin Ayoughi, Shiva Nejati, Mehrdad Sabetzadeh, Patricio Saavedra. "Enhancing Automata Learning with Statistical Machine Learning: A Network Security Case Study". ACM/IEEE International Conference on Model Driven Engineering Languages and Systems (MODELS 2024): 172–182. Its package, [neayoughi/MELA](https://github.com/neayoughi/MELA), is also included in this repository. The files that differ are in the folder [MODELS-2024](MODELS-2024).
 
 # CPS Behavioural Model Synthesis with MELA
 
