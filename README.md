@@ -1,5 +1,5 @@
 > [!NOTE]
-> **Origin:** forked from [neayoughi/CPS-Behavioural-Model-Synthesis](https://github.com/neayoughi/CPS-Behavioural-Model-Synthesis) on December 28, 2026, at 18:48:08 EST (23:48:08 UTC), at commit [`cc00747`](https://github.com/neayoughi/CPS-Behavioural-Model-Synthesis/commit/cc00747eca69).
+> **Origin:** forked from the first author's repository, [neayoughi/CPS-Behavioural-Model-Synthesis](https://github.com/neayoughi/CPS-Behavioural-Model-Synthesis), on December 28, 2026.
 >
 > **Paper:** Negin Ayoughi, Baharin A. Jodat, Armina Faghihi, Patricio Saavedra, Shiva Nejati, Mehrdad Sabetzadeh. "Synthesizing Behavioural Models of Cyber-Physical Systems Using Automata Learning and Statistical Machine Learning". Automated Software Engineering (AUSE) 33(4): 106, 2026.
 >
